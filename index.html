@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Career Path | UD IMPACT</title>
+<meta name="description" content="Global Career Path by UD IMPACT: trained Indian talent who work on your team's tasks, managed by UD IMPACT India.">
+<link rel="canonical" href="https://globalcareerpath.in/">
+<meta property="og:title" content="Global Career Path | UD IMPACT">
+<meta property="og:description" content="Trained Indian talent who work on your team's tasks, managed by UD IMPACT India.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --teal:#1F687C; --navy:#0F2A41; --ivory:#F5F3EC; --ivory50:#FAF9F6;
+    --t10:#E9F0F2; --t20:#D2E1E5; --ink:#333333; --sub:#666666; --line:#E6E6E6;
+    --red:#FF2000;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Montserrat","Pretendard",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+  html[lang="ko"] body{font-family:"Pretendard","Montserrat",system-ui,sans-serif;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{color:var(--navy);line-height:1.3}
+  html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3{font-weight:600}
+  html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3{font-weight:700}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand .logo{height:16px;width:auto;display:block}
+  .brand .gcp{border-left:1px solid var(--line);padding-left:14px}
+  .brand .gcp{font-family:"Montserrat";font-weight:700;color:var(--navy);font-size:18px;letter-spacing:-.2px}
+  .brand .by{font-family:"Montserrat";font-size:12px;color:var(--sub)}
+  .brand .by b{color:var(--teal);font-weight:700;letter-spacing:.5px}
+  .nav-r{display:flex;align-items:center;gap:22px;font-size:14px}
+  .nav-r .lnk{color:var(--sub)}
+  .lang{display:flex;background:var(--t10);border-radius:999px;padding:3px}
+  .lang button{border:0;background:transparent;font:600 12px "Montserrat";color:var(--teal);padding:6px 12px;border-radius:999px;cursor:pointer}
+  .lang button.on{background:var(--teal);color:#fff}
+  .btn{display:inline-block;background:var(--teal);color:#fff;font-weight:600;padding:14px 26px;border-radius:8px;font-size:15px}
+  .btn.ghost{background:#fff;color:var(--teal)}
+  .btn.sm{padding:9px 16px;font-size:13px}
+
+  /* hero */
+  .hero{background:var(--navy);color:#fff;padding:96px 0 88px}
+  .hero .eyebrow{font-family:"Montserrat";font-size:13px;letter-spacing:2px;color:#A3D5E6;font-weight:600;margin-bottom:18px}
+  .hero h1{color:#fff;font-size:46px;max-width:780px}
+  .hero p{font-size:18px;color:#D2E1E5;max-width:640px;margin:22px 0 36px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px;max-width:760px}
+  .kpi{border-top:2px solid #3A8D93;padding-top:14px}
+  .kpi .n{font-family:"Montserrat";font-size:30px;font-weight:700;color:#fff}
+  .kpi .l{font-size:13px;color:#A3D5E6}
+
+  section{padding:88px 0}
+  .sec-eyebrow{font-family:"Montserrat";font-size:12px;letter-spacing:2px;color:var(--teal);font-weight:700;margin-bottom:10px}
+  .sec-title{font-size:32px;margin-bottom:14px}
+  .sec-lead{color:var(--sub);font-size:17px;max-width:680px}
+
+  /* problems */
+  .ivory{background:var(--ivory)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+  .card{background:#fff;border-radius:14px;padding:28px}
+  .ivory .card{background:#fff}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{font-size:15px;color:var(--sub)}
+  .card .ix{font-family:"Montserrat";font-weight:700;color:var(--teal);font-size:14px;margin-bottom:12px}
+
+  /* services */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+  .svc{background:var(--t10);border-radius:16px;padding:36px}
+  .svc .tag{display:inline-block;font:700 11px "Montserrat";letter-spacing:1.5px;color:#fff;background:var(--teal);border-radius:999px;padding:5px 12px;margin-bottom:18px}
+  .svc h3{font-size:24px;margin-bottom:10px}
+  .svc p{color:var(--ink);font-size:15px}
+  .svc ul{list-style:none;margin:20px 0 24px}
+  .svc li{font-size:15px;padding:8px 0;border-bottom:1px solid var(--t20)}
+  .svc li:last-child{border-bottom:0}
+  .svc .price{font-size:14px;color:var(--sub)}
+  .svc .price b{color:var(--navy)}
+
+  /* tasks */
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .pill{background:#fff;border-radius:999px;padding:10px 18px;font-size:14px;color:var(--navy);font-weight:500}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:44px}
+  .step{background:var(--ivory50);border-radius:14px;padding:24px 20px;position:relative}
+  .step .num{font-family:"Montserrat";font-weight:700;font-size:28px;color:var(--teal);line-height:1}
+  .step h3{font-size:16px;margin:14px 0 6px}
+  .step p{font-size:14px;color:var(--sub)}
+
+  /* why */
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+  .why .card{background:var(--t10)}
+
+
+  /* cta band */
+  .cta-band{background:var(--navy);color:#fff;text-align:center;padding:80px 0}
+  .cta-band h2{color:#fff;font-size:32px}
+  .cta-band p{color:#D2E1E5;margin:14px auto 30px;max-width:560px}
+
+  footer{background:#0A1F31;color:#8FB4BE;font-size:13px;padding:40px 0}
+  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+  footer .slogan{font-family:"Montserrat";font-weight:600;color:#fff;letter-spacing:.5px}
+
+  [data-en]{display:none}
+  html[lang="en"] [data-ko]{display:none}
+  html[lang="en"] [data-en]{display:revert}
+
+  @media (max-width:900px){
+    .hero h1{font-size:34px}
+    .grid3,.grid2,.why{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .kpis{grid-template-columns:1fr 1fr 1fr}
+    .nav-r .lnk{display:none}
+  }
+  @media (max-width:640px){
+    .brand .logo{height:12px}
+    .brand .gcp{font-size:14px;white-space:nowrap;padding-left:10px}
+    .brand{gap:10px}
+    .nav-r{gap:10px}
+    .nav-r .btn.sm{display:none}
+  }
+  @media (max-width:520px){
+    .steps{grid-template-columns:1fr}
+    .kpi .n{font-size:24px}
+    .hero{padding:72px 0 64px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand"><img src="logo-teal.png" alt="UD IMPACT" class="logo"><span class="gcp">Global Career Path</span></a>
+    <div class="nav-r">
+      <a class="lnk" href="#services"><span data-ko>서비스</span><span data-en>Services</span></a>
+      <a class="lnk" href="#how"><span data-ko>진행 방식</span><span data-en>How it works</span></a>
+      <div class="lang"><button id="b-ko" onclick="setLang('ko')">KO</button><button id="b-en" onclick="setLang('en')">EN</button></div>
+      <a class="btn sm" href="https://docs.google.com/forms/d/e/1FAIpQLSc7sgyTHy-Y_Hy6KJDs2bnUVgz83W5O1fY_cNpcwcyAHfAhRw/viewform" target="_blank" rel="noopener"><span data-ko>문의하기</span><span data-en>Contact us</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">GLOBAL CAREER PATH · INDIA</div>
+    <h1>
+      <span data-ko>검증된 인도 인재가<br>우리 팀 업무를 함께합니다</span>
+      <span data-en>Trained Indian talent,<br>working on your team's tasks</span>
+    </h1>
+    <p>
+      <span data-ko>리서치, 자료 정리, 콘텐츠 기획, 인도 현지 PM까지. 유디임팩트가 교육으로 검증한 인도 인재가 월 단위로 고객사 업무를 수행하고, 유디임팩트 인도 법인이 관리합니다.</span>
+      <span data-en>Research, documentation, content planning and on-the-ground project management in India. Talent trained and vetted through UD IMPACT programs work on your tasks month by month, managed by UD IMPACT India.</span>
+    </p>
+    <div class="ctas">
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc7sgyTHy-Y_Hy6KJDs2bnUVgz83W5O1fY_cNpcwcyAHfAhRw/viewform" target="_blank" rel="noopener"><span data-ko>도입 문의하기</span><span data-en>Talk to us</span></a>
+      <a class="btn ghost" href="#services"><span data-ko>서비스 보기</span><span data-en>See services</span></a>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><div class="n">35,000+</div><div class="l"><span data-ko>교육한 창업가 (2015~)</span><span data-en>Founders trained since 2015</span></div></div>
+      <div class="kpi"><div class="n">10</div><div class="l"><span data-ko>사업을 운영한 국가</span><span data-en>Countries of operation</span></div></div>
+      <div class="kpi"><div class="n">50+</div><div class="l"><span data-ko>인도 현지 파트너</span><span data-en>Partners in India</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="ivory">
+  <div class="wrap">
+    <div class="sec-eyebrow">WHY</div>
+    <h2 class="sec-title"><span data-ko>이런 고민이 있다면</span><span data-en>If this sounds familiar</span></h2>
+    <div class="grid3">
+      <div class="card"><div class="ix">01</div><h3><span data-ko>사람이 부족합니다</span><span data-en>Not enough hands</span></h3><p><span data-ko>리서치·자료 정리처럼 꼭 필요한 일이 쌓이는데, 정규직을 새로 뽑기엔 부담이 큽니다.</span><span data-en>Research and documentation keep piling up, but a new full-time hire is a big commitment.</span></p></div>
+      <div class="card"><div class="ix">02</div><h3><span data-ko>인도 시장에 사람이 필요합니다</span><span data-en>You need someone in India</span></h3><p><span data-ko>인도 진출을 준비하는데 현지 시장을 조사하고 파트너와 소통할 담당자가 없습니다.</span><span data-en>You are entering India but have no one to research the market and work with local partners.</span></p></div>
+      <div class="card"><div class="ix">03</div><h3><span data-ko>해외 인재는 검증이 어렵습니다</span><span data-en>Hard to vet talent abroad</span></h3><p><span data-ko>이력서만으로는 실제 일하는 방식과 소통 수준을 알기 어렵습니다.</span><span data-en>A CV alone does not show how someone works or communicates.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-eyebrow">SERVICES</div>
+    <h2 class="sec-title"><span data-ko>두 가지 방식으로 함께합니다</span><span data-en>Two ways to work with us</span></h2>
+    <p class="sec-lead"><span data-ko>필요한 만큼 맡기거나, 함께 일해 본 인재를 직접 채용할 수 있습니다.</span><span data-en>Hand over tasks as you need, or hire talent you have already worked with.</span></p>
+    <div class="grid2">
+      <div class="svc">
+        <span class="tag">CLIENT WORK</span>
+        <h3><span data-ko>클라이언트 업무 수행</span><span data-en>Client work delivery</span></h3>
+        <p><span data-ko>유디임팩트 소속 인도 인재가 고객사의 업무를 월 단위로 수행합니다. 근태·품질 관리는 유디임팩트가 맡습니다.</span><span data-en>UD IMPACT talent work on your tasks on a monthly basis. We handle attendance and quality.</span></p>
+        <ul>
+          <li><span data-ko>월 단위 계약, 필요에 따라 연장</span><span data-en>Monthly contract, renew as you need</span></li>
+          <li><span data-ko>업무 범위와 근무 시간을 함께 정함</span><span data-en>Scope and working hours agreed with you</span></li>
+          <li><span data-ko>주 1회 진행 상황 공유</span><span data-en>Weekly progress update</span></li>
+          <li><span data-ko>사정이 생기면 동등한 수준의 인재로 교체</span><span data-en>Replacement with equivalent talent if needed</span></li>
+        </ul>
+        <div class="price"><span data-ko>비용: <b>문의</b> · 신입·경력직에 따라 달라집니다</span><span data-en>Pricing: <b>on request</b> · depends on entry or experienced level</span></div>
+      </div>
+      <div class="svc">
+        <span class="tag">HIRING</span>
+        <h3><span data-ko>채용 연계</span><span data-en>Hiring connect</span></h3>
+        <p><span data-ko>교육과 실무로 검증한 인재를 고객사가 직접 채용하도록 연결합니다. 함께 일해 본 인재의 직접 채용 전환도 가능합니다.</span><span data-en>We connect you with talent vetted through training and real work, so you can hire them directly, including people already working with you.</span></p>
+        <ul>
+          <li><span data-ko>직무에 맞는 후보 추천</span><span data-en>Shortlist matched to the role</span></li>
+          <li><span data-ko>면접 일정 조율과 처우 협의 지원</span><span data-en>Interview scheduling and offer support</span></li>
+          <li><span data-ko>신입부터 경력직까지</span><span data-en>Entry level to experienced</span></li>
+          <li><span data-ko>채용 확정 시 수수료</span><span data-en>Fee only when you hire</span></li>
+        </ul>
+        <div class="price"><span data-ko>비용: <b>문의</b> · 신입·경력직에 따라 달라집니다</span><span data-en>Pricing: <b>on request</b> · depends on entry or experienced level</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ivory">
+  <div class="wrap">
+    <div class="sec-eyebrow">WHAT THEY DO</div>
+    <h2 class="sec-title"><span data-ko>맡길 수 있는 일</span><span data-en>What you can hand over</span></h2>
+    <p class="sec-lead"><span data-ko>현장에 직접 나가야 하는 일을 빼면 대부분의 사무 업무를 맡길 수 있습니다.</span><span data-en>Almost any desk-based work, short of being on site in Korea.</span></p>
+    <div class="pills">
+      <span class="pill"><span data-ko>시장·기업 리서치</span><span data-en>Market and company research</span></span>
+      <span class="pill"><span data-ko>해외 진출 국가 조사</span><span data-en>Country research for global expansion</span></span>
+      <span class="pill"><span data-ko>자료·양식 정리</span><span data-en>Data and document formatting</span></span>
+      <span class="pill"><span data-ko>콘텐츠 기획</span><span data-en>Content planning</span></span>
+      <span class="pill"><span data-ko>브랜드 가이드 기반 디자인</span><span data-en>Design to your brand guide</span></span>
+      <span class="pill"><span data-ko>영문 보고서·제안서</span><span data-en>English reports and decks</span></span>
+      <span class="pill"><span data-ko>인도 현지 파트너 소통</span><span data-en>Liaison with partners in India</span></span>
+      <span class="pill"><span data-ko>인도 현지 프로젝트 PM</span><span data-en>Project management in India</span></span>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-eyebrow">HOW IT WORKS</div>
+    <h2 class="sec-title"><span data-ko>이렇게 진행됩니다</span><span data-en>How it works</span></h2>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3><span data-ko>업무 정하기</span><span data-en>Define the work</span></h3><p><span data-ko>맡길 업무와 근무 시간을 알려 주시면 직무 설명으로 정리합니다.</span><span data-en>Tell us the tasks and hours. We turn them into a role brief.</span></p></div>
+      <div class="step"><div class="num">02</div><h3><span data-ko>후보 추천</span><span data-en>Shortlist</span></h3><p><span data-ko>인재 풀에서 업무에 맞는 후보를 이력과 함께 추천합니다.</span><span data-en>We shortlist matching talent from our pool, with profiles.</span></p></div>
+      <div class="step"><div class="num">03</div><h3><span data-ko>선발</span><span data-en>Select</span></h3><p><span data-ko>직접 면접을 보시거나, 저희가 선발해 배정합니다.</span><span data-en>Interview them yourself, or let us choose for you.</span></p></div>
+      <div class="step"><div class="num">04</div><h3><span data-ko>시작</span><span data-en>Start</span></h3><p><span data-ko>짧게 먼저 시작해 업무 방식과 결과물을 확인합니다.</span><span data-en>Start small and check how they work and what they deliver.</span></p></div>
+      <div class="step"><div class="num">05</div><h3><span data-ko>관리와 연장</span><span data-en>Manage and renew</span></h3><p><span data-ko>주 1회 진행 상황을 공유하고, 월 단위로 이어 갑니다.</span><span data-en>Weekly updates, continued month by month.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ivory">
+  <div class="wrap">
+    <div class="sec-eyebrow">WHY UD IMPACT</div>
+    <h2 class="sec-title"><span data-ko>왜 Global Career Path인가</span><span data-en>Why Global Career Path</span></h2>
+    <div class="why">
+      <div class="card"><h3><span data-ko>교육으로 검증한 인재</span><span data-en>Vetted through training</span></h3><p><span data-ko>유디임팩트 교육 과정과 실제 프로젝트에서 일하는 방식을 확인한 인재를 추천합니다.</span><span data-en>We recommend people whose work we have seen in our programs and real projects.</span></p></div>
+      <div class="card"><h3><span data-ko>한국 고객과의 소통</span><span data-en>Built for Korean clients</span></h3><p><span data-ko>AI 도구를 활용해 한국어로 소통하고, 한국 업무 방식에 맞춰 일합니다.</span><span data-en>Talent communicate in Korean with AI tools and follow Korean working styles.</span></p></div>
+      <div class="card"><h3><span data-ko>인도 법인이 직접 관리</span><span data-en>Managed in India</span></h3><p><span data-ko>뉴델리의 UD IMPACT India가 근태·품질·교체를 책임집니다.</span><span data-en>UD IMPACT India in New Delhi is responsible for attendance, quality and replacement.</span></p></div>
+      <div class="card"><h3><span data-ko>부담 없는 시작</span><span data-en>Easy to start</span></h3><p><span data-ko>정규 채용 없이 월 단위로 시작하고, 필요할 때 늘리거나 줄일 수 있습니다.</span><span data-en>Start monthly without a full-time hire, and scale up or down as you need.</span></p></div>
+    </div>
+  </div>
+</section>
+
+
+<div class="cta-band" id="contact">
+  <div class="wrap">
+    <h2><span data-ko>필요한 업무부터 알려 주세요</span><span data-en>Tell us what you need done</span></h2>
+    <p><span data-ko>업무 분야, 필요한 인재 수준(신입·경력직), 진행 방식을 고르시면 맞는 인재와 견적을 제안드립니다.</span><span data-en>Pick the areas of work, experience level (entry or experienced) and setup, and we will propose the right talent and a quote.</span></p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc7sgyTHy-Y_Hy6KJDs2bnUVgz83W5O1fY_cNpcwcyAHfAhRw/viewform" target="_blank" rel="noopener"><span data-ko>문의 양식 작성하기 (1분)</span><span data-en>Fill in the inquiry form (1 min)</span></a>
+    <p style="margin:18px auto 0;font-size:13px;color:#8FB4BE"><span data-ko>메일 문의: </span><span data-en>Or email: </span>uc_in@udimpact.ai</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap row">
+    <div>
+      <img src="logo-white.png" alt="UD IMPACT" style="height:14px;display:block;margin-bottom:10px"><div class="slogan">act anyway</div>
+      <div style="margin-top:8px">UD IMPACT INDIA PRIVATE LIMITED · New Delhi, India</div>
+      <div><span data-ko>(주)유디임팩트 · 서울특별시 종로구 돈화문로 88-1, 2층</span><span data-en>UD IMPACT · 2F, 88-1 Donhwamun-ro, Jongno-gu, Seoul, Korea</span></div>
+    </div>
+    <div style="text-align:right">
+      <div>uc_in@udimpact.ai</div>
+      <div><a href="https://en.udimpact.ai/" target="_blank" rel="noopener">en.udimpact.ai</a></div>
+      <div style="margin-top:8px">© 2026 UD IMPACT</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function setLang(l){
+    document.documentElement.lang = l;
+    document.getElementById('b-ko').classList.toggle('on', l==='ko');
+    document.getElementById('b-en').classList.toggle('on', l==='en');
+    try{ localStorage.setItem('gcp-lang', l); }catch(e){}
+  }
+  (function(){
+    var saved=null; try{ saved=localStorage.getItem('gcp-lang'); }catch(e){}
+    var l = saved || ((navigator.language||'').toLowerCase().indexOf('ko')===0 ? 'ko' : 'en');
+    setLang(l);
+  })();
+</script>
+</body>
+</html>
